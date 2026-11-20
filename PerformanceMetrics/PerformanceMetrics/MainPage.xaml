@@ -1,0 +1,36 @@
+﻿<ContentPage x:Class="PerformanceMetrics.MainPage"
+             xmlns:imageEditor="clr-namespace:Syncfusion.Maui.ImageEditor;assembly=Syncfusion.Maui.ImageEditor"
+             xmlns:local="clr-namespace:PerformanceMetrics">
+
+    <ContentPage.BindingContext>
+        <local:MainPageViewModel />
+    </ContentPage.BindingContext>
+
+    <Grid RowSpacing="10"
+          RowDefinitions="*,9*">
+        <HorizontalStackLayout Grid.Row="0"
+                               Spacing="5">
+            <Button Text="Low Image"
+                    Clicked="OnButtonClicked"/>
+            <Button Text="Medium Image"
+                    Clicked="OnButtonClicked"/>
+            <Button Text="High Image"
+                    Clicked="OnButtonClicked"/>
+            <Label Text="{Binding TimeTaken,Mode=TwoWay}"
+                    TextColor="Black"
+                    Margin="2"
+                    HorizontalTextAlignment="Center"
+                    VerticalTextAlignment="Center"
+                    FontAttributes="Bold"
+                    FontFamily="Helvicta"/>
+        </HorizontalStackLayout>
+
+        <ActivityIndicator Grid.Row="1"
+                           IsRunning="{Binding IsActive,Mode=TwoWay}"
+                           ZIndex="2"/>
+
+        <imageEditor:SfImageEditor Grid.Row="1"
+                                   x:Name="imageEditor"
+                                   ImageLoaded="OnImageLoaded"/>
+    </Grid>
+</ContentPage>
