@@ -1,5 +1,5 @@
 # Performance-Metrics-Samples-for-.NET-MAUI-ImageEditor
-This repository provides a quick-start example to analyze the loading performance of Syncfusion® .NET MAUI ImageEditor. It includes three buttons to load images different resolution: 250 KB, 2MB, and 3 MB, respectively. Upon loading the image, a timer starts and records the elapsed time once the image is rendered. This example allows you to understand the time taken to load images of different resolution in .NET MAUI ImageEditor.
+This repository provides a quick-start example to analyze the loading performance of Syncfusion® .NET MAUI ImageEditor. It includes three buttons to load images different resolution: 250 KB, 2 MB, and 3 MB, respectively. Upon loading the image, a timer starts and records the elapsed time once the image is rendered. This example allows you to understand the time taken to load images of different resolution in .NET MAUI ImageEditor.
 
 ## Steps to Run the Demo
 **Step 1**: Clone or download the `dot_net_MAUI_ImageEditor_Performance_Analysis` repository. 
